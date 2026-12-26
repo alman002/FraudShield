@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-04-25T02:15:00Z",
+  "amount": 745.50,
+  "avg_amount_30d": 62.00,
+  "transactions_1h": 5,
+  "account_age_days": 28,
+  "distance_km": 1250.0,
+  "new_device": true,
+  "international": true,
+  "channel": "online",
+  "merchant_category": "electronics"
+}

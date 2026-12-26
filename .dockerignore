@@ -1,0 +1,10 @@
+*
+!pyproject.toml
+!uv.lock
+!fraudshield/
+!fraudshield/*.py
+!dashboard.py
+!.streamlit/
+!.streamlit/config.toml
+fraudshield/__pycache__/
+.streamlit/secrets.toml

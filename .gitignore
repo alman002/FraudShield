@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+artifacts/
+*.joblib
+*.pkl
+*.log
+.env*
+.streamlit/secrets.toml
+.DS_Store
+.idea/
+.vscode/
